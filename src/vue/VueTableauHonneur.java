@@ -14,6 +14,7 @@ import javafx.scene.image.ImageView;
 import javafx.scene.input.MouseEvent;
 import javafx.scene.layout.AnchorPane;
 import javafx.scene.shape.Rectangle;
+import vue.badgeDragonBall.COULEUR;
 
 public class VueTableauHonneur extends Vue {
 
@@ -33,7 +34,7 @@ public class VueTableauHonneur extends Vue {
 		super.activerControles();
 		
 		
-		AnchorPane badgeDragonBall = new badgeDragonBall();
+		AnchorPane badgeDragonBall = new badgeDragonBall().decorationGoku().deCouleur(COULEUR.VERT).dragonBallBleu().weaponPoll().ecussonGo().proclamant("Dragon Ball");
 		AnchorPane espaceTravail = (AnchorPane)lookup("#espace-travail");
 		espaceTravail.getChildren().add(badgeDragonBall);
 	
